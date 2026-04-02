@@ -1,0 +1,45 @@
+.App {
+  text-align: center;
+  padding: 8px;
+}
+
+#gcAppRoot,
+#gcAppRoot p,
+#gcAppRoot td,
+#gcAppRoot .MuiTableCell,
+#gcAppRoot .MuiDataGrid-cell,
+#gcAppRoot .MuiChip-root,
+#gcAppRoot li {
+  font-family: 'NunitoSans', Arial, Helvetica, sans-serif !important;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'NunitoSans';
+  src:
+    local('NunitoSans'),
+    url('../assests/fonts/NunitoSans-VariableFont.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  src: local('Quicksand') url(../assests/fonts/Quicksand-VariableFont.ttf)
+    format('truetype');
+}
+/*
+@font-face {
+  font-family: 'SourceSans3';
+  src: local('SourceSans3') url(../assests/fonts/SourceSans3-VariableFont.ttf)
+    format('truetype');
+}
+
+@font-face {
+  font-family: 'RobotoSerif';
+  src: local('RobotoSerif') url(../assests/fonts/RobotoSerif-VariableFont.ttf)
+    format('truetype');
+} 
+@font-face {
+  font-family: 'Asap';
+  src: local('Asap') url(../assests/fonts/Asap-VariableFont.ttf)
+    format('truetype');
+}*/

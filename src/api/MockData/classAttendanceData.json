@@ -1,0 +1,82 @@
+[
+    {
+        "teamId": 727,
+        "classNum": 1,
+        "classDate": "2024-08-03T00:00:00-04:00",
+        "attendanceStatus": [
+            {
+                "bkId": "17673",
+                "userId": 4704,
+                "displayName": "Gatha Kamalbhai Dhanani",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17689",
+                "userId": 7329,
+                "displayName": "Khushi Ankitaben Panchasara",
+                "isPresent": 2
+            },
+            {
+                "bkId": "40796",
+                "userId": 8015,
+                "displayName": "Kiara Kinjal Rathod",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17681",
+                "userId": 8725,
+                "displayName": "Mahika Jasmin Patel",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17674",
+                "userId": 9888,
+                "displayName": "Navya Ankit Patel",
+                "isPresent": 2
+            },
+            {
+                "bkId": "17685",
+                "userId": 11957,
+                "displayName": "Risha Nishant Kukadia",
+                "isPresent": 1
+            }
+        ]
+    },
+    {
+        "teamId": 727,
+        "classNum": 2,
+        "classDate": "2024-08-10T00:00:00-04:00",
+        "attendanceStatus": [
+            {
+                "bkId": "17673",
+                "userId": 4704,
+                "displayName": "Gatha Kamalbhai Dhanani",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17689",
+                "userId": 7329,
+                "displayName": "Khushi Ankitaben Panchasara",
+                "isPresent": 1
+            },
+            {
+                "bkId": "40796",
+                "userId": 8015,
+                "displayName": "Kiara Kinjal Rathod",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17681",
+                "userId": 8725,
+                "displayName": "Mahika Jasmin Patel",
+                "isPresent": 1
+            },
+            {
+                "bkId": "17674",
+                "userId": 9888,
+                "displayName": "Navya Ankit Patel",
+                "isPresent": 2
+            }
+        ]
+    }
+]

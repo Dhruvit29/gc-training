@@ -1,0 +1,52 @@
+[
+    {
+        "inqId" : 1,
+        "createdDate" : "06/26/2024",
+        "inquiryTopic" : "Grading Data",
+        "comment" : "Not able to see data",
+        "assignedTo" : null,
+        "inquiryBy" : "Ramesh",
+        "inquiryStatus" : null
+
+    },
+    {
+        "inqId" : 2,
+        "createdDate" : "06/26/2024",
+        "inquiryTopic" : "Grading Data",
+        "comment" : "Not able to see data",
+        "assignedTo" : null,
+        "inquiryBy" : "Ramesh",
+        "inquiryStatus" : null
+
+    },
+    {
+        "inqId" : 3,
+        "createdDate" : "06/26/2024",
+        "inquiryTopic" : "Grading Data",
+        "comment" : "Not able to see data",
+        "assignedTo" : null,
+        "inquiryBy" : "Ramesh",
+        "inquiryStatus" : null
+
+    },
+    {
+        "inqId" : 4,
+        "createdDate" : "06/26/2024",
+        "inquiryTopic" : "Grading Data",
+        "comment" : "Not able to see data",
+        "assignedTo" : null,
+        "inquiryBy" : "Ramesh",
+        "inquiryStatus" : null
+
+    },
+    {
+        "inqId" : 5,
+        "createdDate" : "06/26/2024",
+        "inquiryTopic" : "Grading Data",
+        "comment" : "Not able to see data",
+        "assignedTo" : null,
+        "inquiryBy" : "Ramesh",
+        "inquiryStatus" : null
+
+    }
+]
